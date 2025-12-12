@@ -1,0 +1,5 @@
+{
+  "name": "NeuroSpeech PWA",
+  "description": "A minimal, offline-capable Progressive Web App for high-quality Text-to-Speech generation using advanced AI models.",
+  "requestFramePermissions": []
+}
